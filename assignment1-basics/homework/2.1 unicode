@@ -1,0 +1,4 @@
+1) what character does chr(0) return ?
+  '\x00' = null byte?
+
+2) 

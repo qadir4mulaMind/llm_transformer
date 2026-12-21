@@ -1,0 +1,11 @@
+.pytest_cache/
+data/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
